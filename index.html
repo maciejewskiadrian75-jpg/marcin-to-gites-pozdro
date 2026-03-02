@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marcin to gites pozdro</title>
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(45deg, black, #111, #222);
+  background-size:400% 400%;
+  animation:tlo 8s infinite alternate;
+  color:white;
+  font-family:Arial, sans-serif;
+  text-align:center;
+  overflow:hidden;
+}
+
+@keyframes tlo{
+  0%{background-position:left;}
+  100%{background-position:right;}
+}
+
+h1{
+  font-size:50px;
+  animation:miganie 1.2s infinite;
+}
+
+@keyframes miganie{
+  0%{opacity:1;}
+  50%{opacity:0.4;}
+  100%{opacity:1;}
+}
+
+.emotki{
+  font-size:50px;
+  margin:20px;
+  animation:unoszenie 2s infinite ease-in-out;
+}
+
+@keyframes unoszenie{
+  0%{transform:translateY(0);}
+  50%{transform:translateY(-15px);}
+  100%{transform:translateY(0);}
+}
+
+img{
+  width:200px;
+  margin-top:20px;
+  animation:obracanie 6s linear infinite;
+}
+
+@keyframes obracanie{
+  from{transform:rotate(0deg);}
+  to{transform:rotate(360deg);}
+}
+
+button{
+  margin-top:30px;
+  padding:10px 20px;
+  font-size:18px;
+  background:red;
+  color:white;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:white;
+  color:black;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Marcin Marcin ciągnie druta</h1>
+
+<div class="emotki">💀💀💀</div>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/House_icon_black.svg" alt="Dom">
+
+<button onclick="alert('Marcin to gites pozdro 🔥')">Kliknij mnie</button>
+
+</body>
+</html>
